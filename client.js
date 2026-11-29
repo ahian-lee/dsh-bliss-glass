@@ -1,4 +1,4 @@
-// dsh-bliss-glass v1.0.5 - Bliss wallpaper & frosted-glass UI for DeepSeek Harness
+// dsh-bliss-glass v1.0.6 - Bliss wallpaper & frosted-glass UI for DeepSeek Harness
 // @local/bliss-wallpaper v2.5.0 — 壁纸 + 二级菜单切换器（选图/添加/自动处理）+ 浮动玻璃组件
 window.__ModuleLoader__.load({
   id: 'dsh-bliss-glass',
@@ -81,8 +81,8 @@ window.__ModuleLoader__.load({
       /* 浅色 */
       '  --dsw-specific-sidebar-fill: rgba(255,255,255,0.10) !important;',
       '  --dsw-specific-input-major: rgba(255,255,255,0.10) !important;',
-      '  --dsw-specific-menu: rgba(255,255,255,0.26) !important;',
-      '  --dsw-menu-surface-fill: rgba(255,255,255,0.26) !important;',
+      '  --dsw-specific-menu: rgba(255,255,255,0.78) !important;',
+      '  --dsw-menu-surface-fill: rgba(255,255,255,0.78) !important;',
       '  --dsw-specific-bubble: rgba(255,255,255,0.14) !important;',
       '  --dsw-alias-bg-layer-1: rgba(255,255,255,0.26) !important;',
       '  --dsw-alias-bg-layer-2: rgba(255,255,255,0.34) !important;',
@@ -113,8 +113,8 @@ window.__ModuleLoader__.load({
       '  --bliss-glass-blur: 14px !important;',
       '  --dsw-specific-sidebar-fill: rgba(16,19,24,0.28) !important;',
       '  --dsw-specific-input-major: rgba(22,26,32,0.24) !important;',
-      '  --dsw-specific-menu: rgba(22,26,32,0.44) !important;',
-      '  --dsw-menu-surface-fill: rgba(22,26,32,0.44) !important;',
+      '  --dsw-specific-menu: rgba(30,34,42,0.80) !important;',
+      '  --dsw-menu-surface-fill: rgba(30,34,42,0.80) !important;',
       '  --dsw-specific-bubble: rgba(22,26,32,0.28) !important;',
       '  --dsw-alias-bg-layer-1: rgba(22,26,32,0.50) !important;',
       '  --dsw-alias-bg-layer-2: rgba(22,26,32,0.60) !important;',
