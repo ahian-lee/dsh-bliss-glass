@@ -8,6 +8,7 @@
   </p>
   <p>
     <a href="https://github.com/ahian-lee/dsh-bliss-glass/releases/latest"><img src="https://img.shields.io/github/v/release/ahian-lee/dsh-bliss-glass?display_name=release&label=release" alt="release"/></a>
+    <a href="https://github.com/ahian-lee/dsh-bliss-glass/releases"><img src="https://img.shields.io/github/downloads/ahian-lee/dsh-bliss-glass/total?label=downloads&color=2563eb" alt="downloads"/></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license"/></a>
     <a href="https://github.com/dsh-market/dsh-market"><img src="https://img.shields.io/badge/dsh--market-Themes-1f8f8f" alt="dsh-market"/></a>
     <img src="https://img.shields.io/badge/platform-desktop%20%7C%20mobile-teal" alt="platform"/>
@@ -18,6 +19,8 @@
 ---
 
 ## English
+
+![dsh-bliss-glass release download history](assets/downloads-xkcd.svg)
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) theme built on a simple contrast: the sun-lit, natural scenery wallpapers of the Windows XP era as the desktop backdrop — and every panel of the web UI rendered as modern frosted glass on top of it.
 
