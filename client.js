@@ -1,4 +1,4 @@
-// dsh-bliss-glass v1.0.6 - Bliss wallpaper & frosted-glass UI for DeepSeek Harness
+// dsh-bliss-glass v1.0.7 - Bliss wallpaper & frosted-glass UI for DeepSeek Harness
 // @local/bliss-wallpaper v2.5.0 — 壁纸 + 二级菜单切换器（选图/添加/自动处理）+ 浮动玻璃组件
 window.__ModuleLoader__.load({
   id: 'dsh-bliss-glass',
@@ -143,21 +143,21 @@ window.__ModuleLoader__.load({
       '  -webkit-backdrop-filter: blur(10px) saturate(1.3);',
       '  box-shadow: inset 0 1px 0 rgba(255,255,255,0.16) !important;',
       '}',
-      '[class*="_toast_l6cvn_"] { backdrop-filter: blur(14px) saturate(1.3); }',
+      '[class*="_toast_l6cvn_"], [class*="IeL-4W_toast"] { backdrop-filter: blur(14px) saturate(1.3); }',
       '[data-windows-titlebar] .ZTP-Xa_frame, [data-windows-titlebar] .mP3x-q_frame { background: transparent !important; }',
       '[class*="2H3hWW_root"], [class*="2Q3W_root"] { background: transparent !important; }',
       /* ── 统一玻璃：所有框框都用聊天框卡片这一种配方 ── */
-      '[class*="Xt1eiG_panel"], [class*="MTwa3q_panel"], [class*="_2WTFBq_panel"], [class*="v1kfCW_panel"],',
-      '[class*="wq12jW_menu"], [class*="q7hbua_menu"], [class*="CVUQCW_panel"], [class*="_3tUStW_list"],',
-      '[class*="Z9Jnlq_menu"],',
-      '[class*="_material_ri079_"],',
-      '[data-composer-card], [class*="RlGAzG_card"], [class*="BuPN2G_card"], [class*="GRgSLq_card"], [class*="_dialog_o6lrb_"] {',
+      '[class*="Xt1eiG_panel"], [class*="MTwa3q_panel"], [class*="_2WTFBq_panel"], [class*="v1kfCW_panel"], [class*="_7W63OG_panel"],',
+      '[class*="wq12jW_menu"], [class*="q7hbua_menu"], [class*="CVUQCW_panel"], [class*="_3tUStW_list"], [class*="i9XceG_list"],',
+      '[class*="Z9Jnlq_menu"], [class*="pc3rQa_menu"],',
+      '[class*="_material_ri079_"], [class*="_4xPJAW_material"],',
+      '[data-composer-card], [class*="RlGAzG_card"], [class*="BuPN2G_card"], [class*="GRgSLq_card"], [class*="_dialog_o6lrb_"], [class*="YND1Ca_dialog"] {',
       '  backdrop-filter: blur(var(--bliss-glass-blur)) saturate(1.4) !important;',
       '  -webkit-backdrop-filter: blur(var(--bliss-glass-blur)) saturate(1.4) !important;',
       '  box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 8px 28px rgba(0,0,0,0.07) !important;',
       '}',
       /* dash 候选框天生没有背景，必须补玻璃填充 */
-      '[class*="Z9Jnlq_menu"] { background: var(--dsw-specific-menu) !important; }',
+      '[class*="Z9Jnlq_menu"], [class*="pc3rQa_menu"] { background: var(--dsw-specific-menu) !important; }',
       /* 插件/未知面板的玻璃由 token 层负责（layer-1/2/3 磨砂级浓度） */
     ].join('\n');
 
