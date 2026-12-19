@@ -20,7 +20,13 @@
 
 ## English
 
-![dsh-bliss-glass release download history](assets/downloads-xkcd.svg)
+<a href="https://www.star-history.com/#ahian-lee/dsh-bliss-glass&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ahian-lee/dsh-bliss-glass&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ahian-lee/dsh-bliss-glass&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ahian-lee/dsh-bliss-glass&type=Date" />
+ </picture>
+</a>
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) theme built on a simple contrast: the sun-lit, natural scenery wallpapers of the Windows XP era as the desktop backdrop — and every panel of the web UI rendered as modern frosted glass on top of it.
 
